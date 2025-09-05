@@ -1,0 +1,23 @@
+[project]
+name = "arq-workflows-example"
+version = "0.1.0"
+description = "1-Day ARQ + Redis Workflow Proof of Concept"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "Your Name" }
+]
+
+dependencies = [
+  "arq>=0.25",
+  "redis>=5.0.0",
+  "python-dotenv>=1.0.0",
+  "fastapi>=0.110.0",
+  "uvicorn[standard]>=0.23.0",
+]
+
+[tool.uv]
+# Project managed with uv. See README for usage instructions.
+
+
